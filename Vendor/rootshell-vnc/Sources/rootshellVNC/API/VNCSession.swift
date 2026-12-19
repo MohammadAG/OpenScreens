@@ -4407,6 +4407,7 @@ public final class VNCSession {
             requestsVirtualDisplays:
                 configuration.displaySizingMode == .matchClient,
             virtualDisplayName: configuration.virtualDisplayName,
+            requestsHDR: configuration.requestsHDR,
             viewerName: configuration.viewerName,
             appleMediaTilesPerFrameOverride:
                 appleMediaTilesPerFrameOverride,
